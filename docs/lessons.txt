@@ -10,3 +10,5 @@ I saw online that it might be beneficial to incorporate a second container for t
 I added a docker-compose file. It seems to coordinate multiple docker containers to run without the stress of handwriting the commands. For example, I integrated a test script to check the performance of the app and its latency speed to ensure it does not take too long.
 I found it interesting observing the multi-stage build from last week when I added requirements this week, such as pytest. This combined with the docker compose was interesting to see play out.
 I found it challenging identifying issues in the docker compose, such as ensuring the context was ".." in order to run from the correct directory.
+
+Today is 12/2/2026
