@@ -6,7 +6,7 @@ I also found it interesting that one may copy multiple folders to the same folde
 I found it challenging to identify which commands should be ran while the container is running vs those that may be ran on the base image.
 
 Today is 12/1/2026
-I saw online that it might be beneficial to oncorporate a second container for testing. When looking into how to build a test container with an application serving container, I discovered the docker-compose file. Which spins up and networks multiple containers on a single machine. It will not be transferrable to Kubernetes deployment. But seems worth the time.
+I saw online that it might be beneficial to incorporate a second container for testing. When looking into how to build a test container with an application serving container, I discovered the docker-compose file. Which spins up and networks multiple containers on a single machine. It will not be transferrable to Kubernetes deployment. But seems worth the time.
 I added a docker-compose file. It seems to coordinate multiple docker containers to run without the stress of handwriting the commands. For example, I integrated a test script to check the performance of the app and its latency speed to ensure it does not take too long.
 I found it interesting observing the multi-stage build from last week when I added requirements this week, such as pytest. This combined with the docker compose was interesting to see play out.
 I found it challenging identifying issues in the docker compose, such as ensuring the context was ".." in order to run from the correct directory.
