@@ -1,0 +1,29 @@
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8080:80"
+    volumes:
+      - ..:/code
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:80/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+  
+  tests:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    command: python -m pytest -s
+    volumes:
+      - ..:/code
+    environment:
+    - API_URL=http://app:80
+    depends_on:
+      app:
+        condition: service_healthy
+    profiles:
+      - test
