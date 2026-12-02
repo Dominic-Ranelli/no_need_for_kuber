@@ -16,6 +16,8 @@ dependencies = [
     "pandas>=2.3.3",
     "toml-cli>=0.8.2",
     "pymupdf",
+    "pytest",
+    "httpx"
 ]
 
 [project.optional-dependencies]

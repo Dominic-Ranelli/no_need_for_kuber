@@ -7,6 +7,8 @@ Running on docker:
 docker build --pull --no-cache -t myimage -f docker/Dockerfile .
 docker run -p 8080:80 myimage
 
+Running docker compose:
+docker compose -f docker/docker-compose.yml --profile test run --rm --build tests
 
 Update requirements:
 uv pip compile pyproject.toml -o requirements.txt --generate-hashes
@@ -22,7 +24,7 @@ For tests:
 PYTHONPATH=. uv run pytest --cov=app --cov-report=term-missing
 
 For testing latency:
-PYTHONPATH=. uv run python tests/test_latency.py
+python tests/latency_test.py
 
 To catch mismatches:
 mypy app/main.py
