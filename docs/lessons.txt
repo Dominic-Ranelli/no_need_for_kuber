@@ -17,3 +17,8 @@ Today is 12/11/2026
 I downloaded minikube and ran my first cluster. I was curious if running the master node without running a worker node would take CPU space. It does (obiously), but I was curious if the master node was lightweight. It is lightweight, but not enough to take 0% cpu. 
 Right now I am just playing around with the minikube CLI. "get nodes" shows me the nodes I have running. I only have one control-plane or master node running. I understand that I could hypothetically run my app on the same node (use the control-plane as a worker node as well). Where's the fun in that?
 I ran "get pods -A". There is a clear difference between pods and nodes. Upon inspection it seems that a node is the physical location of the compute or running applications, while pod refers to the software that runs on it. This is why when I ran get pods, there were multiple namespaces already running. The master plane needs software initially running in order to maintain the desired state of the pod. Each of these softwares (pods) fit on the master node, just like how when I run my app, the database, inference script, etc. will run on the worker node. 
+I found it interesting that it took me this long to understand the difference between a pod and a cluster.
+I didn't find anything challenging, I just setup kubernetes really.
+
+Today is still 12/11/2026 (stuck on plane)
+I will be creating a deployment manifest for my inference Docker image. 
