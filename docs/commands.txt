@@ -1,6 +1,14 @@
 Hello World! 
 
-I have not yet setup the toml file. I will do that now.
+Kubernetes:
+Observe running nodes in cluster:
+kubectl get nodes
+
+Show where everything is running:
+kubectl get-info
+
+Show pods running:
+kubectl get pods -A
 
 Something interesting I learned in general upkeep, when making changes to code, I should run:
 Running on docker:
