@@ -1,5 +1,5 @@
 apiVersion: apps/v1
-kind: deployment
+kind: Deployment
 metadata:
   name: app-deployment
   labels:
@@ -13,8 +13,9 @@ spec:
     metadata:
       labels:
         app: my-app
+    spec:
       containers:
         - name: my-app-containers
-          image: docker/Dockerfile:v1.0
+          image: docker-app:latest
           ports:
             - containerPort: 8000

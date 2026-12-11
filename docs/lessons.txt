@@ -22,3 +22,4 @@ I didn't find anything challenging, I just setup kubernetes really.
 
 Today is still 12/11/2026 (stuck on plane)
 I will be creating a deployment manifest for my inference Docker image. 
+The manifest was created, the image was re-built. I loaded the applied the image to the cluster. I then experienced an error. I imagine my manifest was incorrect in a way. We will see. Plane is landing, important to note that stopping and restarting minikube will trigger an automatic pod restart. So I do not believe I will have to do it manually. Good to know.
